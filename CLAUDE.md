@@ -13,6 +13,7 @@ Este repositorio es la memoria de conocimiento compartida entre todos los proyec
 - Un archivo `.md` por fuente, en `recursos/<tema>/`, con nombre en minúsculas y guiones.
 - Cabecera YAML: `titulo`, `fuente`, `tipo`, `tema`, `añadido`, `aplica_a`.
 - Estructura: ideas clave (resumidas, nunca la transcripción entera) → matices o avisos (p. ej. diferencias España/EE. UU.) → «Cómo aplicarlo a mis proyectos».
+- Si Álvaro pide guardar también la transcripción, va aparte, limpia (sin marcas de tiempo), en `recursos/<tema>/transcripciones/` con el mismo nombre de archivo. El documento principal sigue siendo el resumen.
 - Añade una línea al índice de `README.md` en la misma tarea.
 - Si un tema nuevo no encaja en las carpetas existentes, crea `recursos/<tema-nuevo>/` y añádelo al índice.
 
