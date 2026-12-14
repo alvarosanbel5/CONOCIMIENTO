@@ -1,6 +1,6 @@
 # Conocimiento · Álvaro
 
-Base de conocimiento personal para que Claude la consulte desde cualquier proyecto. Instrucciones para Claude en [`CLAUDE.md`](CLAUDE.md).
+Base de conocimiento personal para que Claude la consulte desde cualquier proyecto. Instrucciones para Claude en [`CLAUDE.md`](CLAUDE.md). Lo que falta por transcribir, por prioridad: [`PENDIENTES.md`](PENDIENTES.md).
 
 ## Estructura
 ```
