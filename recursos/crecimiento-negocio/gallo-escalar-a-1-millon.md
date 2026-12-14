@@ -11,7 +11,7 @@ aplica_a: [consultoria-reventa, marca-personal]
 
 **Tesis:** el camino rápido a los primeros 10.000-20.000 € no es el mismo que el camino a 1 millón al año sostenible. Primero eliges bien el barco (mercado y oferta), luego vendes uno a uno con mucho volumen de llamadas para aprender, y solo después sistematizas, retienes y amplificas. Equipo de 2 personas como máximo y mucha IA.
 
-Transcripción limpia completa: [`transcripciones/gallo-escalar-a-1-millon.md`](transcripciones/gallo-escalar-a-1-millon.md).
+Transcripción limpia completa: [`transcripciones/gallo-escalar-a-1-millon.md`](transcripciones/gallo-escalar-a-1-millon.md). Relacionados: [el foso frente a la IA](gallo-foso-frente-a-la-ia.md) y [el embudo de backend](gallo-embudo-de-backend.md), que desarrolla el punto 9 y matiza el punto 6 (cualificar por probabilidad de éxito).
 
 ## Ideas clave (lo que dice la fuente)
 
